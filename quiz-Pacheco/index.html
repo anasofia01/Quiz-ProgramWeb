@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jueguito Quiz</title>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Hidden Word</h1>
+        <p id="palabra-escondida"></p>
+        <form id="form-game">
+            <input type="text" placeholder="Coloca una letra" id="input-text" maxlength="1" required/>
+            <button type="submit" id="btn-verify">Verificar</button>
+            <button type="button" id="random-btn">Random</button>
+        </form>
+        <p id="tries"></p>
+        <p id="mistakes"></p>
+        <p id="mensaje"></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
